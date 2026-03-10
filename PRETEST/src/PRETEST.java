@@ -1,13 +1,15 @@
 import java.util.Scanner;
 public class PRETEST {
     public static void main(String[] args) throws Exception {
+        Scanner sc = new Scanner(System.in);
+
         System.out.println("Masukkan usia:");
-        int usia = new Scanner (System.in).nextInt();
+        int usia = sc.nextInt();
         if (usia >= 18){
         System.out.println("Masukkan berat badan: ");
-        float berat = new Scanner (System.in).nextFloat();
+        float berat = sc.nextFloat();
         System.out.println("Masukkan kadar hemoglobin: ");
-        float hemoglobin = new Scanner (System.in).nextFloat();
+        float hemoglobin = sc.nextFloat();
 
         
             if (hemoglobin >= 12.5){
