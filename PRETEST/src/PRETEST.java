@@ -6,7 +6,7 @@ public class PRETEST {
         System.out.println("Masukkan usia:");
         int usia = sc.nextInt();
         if (usia >= 18){
-        System.out.println("Masukkan berat badan: ");
+        System.out.println("Masukkan berat badan: "); //saya tidak memasukkan berat badan sebagai syarat karena relatif.
         float berat = sc.nextFloat();
         System.out.println("Masukkan kadar hemoglobin: ");
         float hemoglobin = sc.nextFloat();
